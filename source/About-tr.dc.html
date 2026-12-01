@@ -239,9 +239,9 @@ class Component extends DCLogic {
     Object.keys(hd).forEach((k) => { if (t[k] === undefined) t[k] = hd[k]; });
 
     const markets = {
-      detached: { label: 'Müstakil evler', headline: 'müstakil evler dengede', summary: 'Müstakil ev fiyatları yıllık bazda neredeyse sabit; satışlar geçen ekime göre daha az. Doğru fiyatlanan evler hâlâ satılıyor.', price: '735.100 $', yoy: '−%0,72', sales: '847', inventory: '2.832', dom: '39 gün', mos: '3,3' },
-      townhouse: { label: 'Sıra evler', headline: 'sıra ev fiyatları geriliyor', summary: 'Piyasaya daha fazla sıra ev çıkması fiyatları biraz aşağı çekti; alıcılara daha fazla seçenek ve karar vermek için zaman tanıyor.', price: '407.500 $', yoy: '−%5,1', sales: '241', inventory: '1.069', dom: '46 gün', mos: '4,4' },
-      condo: { label: 'Daireler', headline: 'daire alıcıları güç kazanıyor', summary: 'Daire fiyatları yıllık bazda düşük ve arz bol; alıcıların gerçek bir pazarlık payı var.', price: '288.800 $', yoy: '−%7,9', sales: '320', inventory: '1.691', dom: '55 gün', mos: '5,3' }
+      detached: { label: 'Müstakil evler', headline: 'müstakil evler dengede', summary: 'Müstakil ev fiyatları yıllık bazda neredeyse sabit; satışlar geçen kasıma göre daha az. Doğru fiyatlanan evler hâlâ satılıyor.', price: '728.600 $', yoy: '−%0,04', sales: '716', inventory: '2.368', dom: '44 gün', mos: '3,3' },
+      townhouse: { label: 'Sıra evler', headline: 'sıra ev fiyatları geriliyor', summary: 'Piyasaya daha fazla sıra ev çıkması fiyatları biraz aşağı çekti; alıcılara daha fazla seçenek ve karar vermek için zaman tanıyor.', price: '408.000 $', yoy: '−%4,9', sales: '220', inventory: '958', dom: '52 gün', mos: '4,4' },
+      condo: { label: 'Daireler', headline: 'daire alıcıları güç kazanıyor', summary: 'Daire fiyatları yıllık bazda düşük ve arz bol; alıcıların gerçek bir pazarlık payı var.', price: '283.400 $', yoy: '−%8,1', sales: '266', inventory: '1.523', dom: '52 gün', mos: '5,7' }
     };
     const mk = (this.state && this.state.market) || 'detached';
     const marketTabs = Object.keys(markets).map((k) => {
@@ -257,15 +257,15 @@ class Component extends DCLogic {
     });
 
     const hoods = [
-      { name: 'Mahogany', district: 'Güneydoğu', price: '695.700 $', yoy: '−%1,18', photo: 'Mahogany gölü ve plajı', blurb: 'Plaj kulübü, sulak alanları ve yürüyüş yolları olan, yeni evlerden geniş bir seçenek sunan bir göl mahallesi.' },
-      { name: 'Auburn Bay', district: 'Güneydoğu', price: '695.700 $', yoy: '−%1,18', photo: 'Auburn Bay gölü', blurb: 'South Health Campus\'a yakın, genç ailelerin sevdiği bir göl mahallesi.' },
-      { name: 'Seton', district: 'Güneydoğu', price: '695.700 $', yoy: '−%1,18', photo: 'Seton kent merkezi', blurb: 'South Health Campus, büyük bir YMCA, mağazalar ve restoranlarla büyüyen bir kent merkezi.' },
-      { name: 'Altadore', district: 'Şehir Merkezi', price: '992.500 $', yoy: '+%3,29', photo: 'Altadore\'da yeni yapılmış evlerin olduğu bir sokak', blurb: 'Marda Loop ve River Park\'a yakın, modern yeni yapılarıyla bilinen şehir içi yaşam.' },
-      { name: 'Kensington', district: 'Şehir Merkezi', price: '992.500 $', yoy: '+%3,29', photo: 'Kensington Road\'daki dükkânlar', blurb: 'Bow Nehri\'ne ve CTrain\'e yakın, kafeler ve dükkânlarla dolu yürünebilir sokaklar.' },
-      { name: 'Aspen Woods', district: 'Batı', price: '988.400 $', yoy: '+%3,15', photo: 'Aspen Woods\'taki evler', blurb: 'Özel okullara yakın, dağlara hızlı erişimi olan batı yakasında daha büyük evler.' },
-      { name: 'Tuscany', district: 'Kuzeybatı', price: '765.500 $', yoy: '−%2,53', photo: 'Tuscany vadi yolu', blurb: 'Vadi yürüyüş yolları ve kendi CTrain istasyonu olan köklü bir aile mahallesi.' },
-      { name: 'Evanston', district: 'Kuzey', price: '635.700 $', yoy: '−%3,46', photo: 'Evanston parkı', blurb: 'Parkları ve Stoney Trail\'e kolay erişimi olan, daha yeni ve daha uygun fiyatlı aile evleri.' },
-      { name: 'Cranston', district: 'Güneydoğu', price: '695.700 $', yoy: '−%1,18', photo: 'Cranston sırtı ve Bow Nehri vadisi', blurb: 'Fish Creek Park\'ın yanında, Bow Nehri vadisi yürüyüş yolları ve büyük bir sakinler kulübü olan bir aile mahallesi.' }
+      { name: 'Mahogany', district: 'Güneydoğu', price: '674.900 $', yoy: '−%1,92', photo: 'Mahogany gölü ve plajı', blurb: 'Plaj kulübü, sulak alanları ve yürüyüş yolları olan, yeni evlerden geniş bir seçenek sunan bir göl mahallesi.' },
+      { name: 'Auburn Bay', district: 'Güneydoğu', price: '674.900 $', yoy: '−%1,92', photo: 'Auburn Bay gölü', blurb: 'South Health Campus\'a yakın, genç ailelerin sevdiği bir göl mahallesi.' },
+      { name: 'Seton', district: 'Güneydoğu', price: '674.900 $', yoy: '−%1,92', photo: 'Seton kent merkezi', blurb: 'South Health Campus, büyük bir YMCA, mağazalar ve restoranlarla büyüyen bir kent merkezi.' },
+      { name: 'Altadore', district: 'Şehir Merkezi', price: '990.700 $', yoy: '+%4,68', photo: 'Altadore\'da yeni yapılmış evlerin olduğu bir sokak', blurb: 'Marda Loop ve River Park\'a yakın, modern yeni yapılarıyla bilinen şehir içi yaşam.' },
+      { name: 'Kensington', district: 'Şehir Merkezi', price: '990.700 $', yoy: '+%4,68', photo: 'Kensington Road\'daki dükkânlar', blurb: 'Bow Nehri\'ne ve CTrain\'e yakın, kafeler ve dükkânlarla dolu yürünebilir sokaklar.' },
+      { name: 'Aspen Woods', district: 'Batı', price: '985.600 $', yoy: '+%4,84', photo: 'Aspen Woods\'taki evler', blurb: 'Özel okullara yakın, dağlara hızlı erişimi olan batı yakasında daha büyük evler.' },
+      { name: 'Tuscany', district: 'Kuzeybatı', price: '762.100 $', yoy: '−%0,43', photo: 'Tuscany vadi yolu', blurb: 'Vadi yürüyüş yolları ve kendi CTrain istasyonu olan köklü bir aile mahallesi.' },
+      { name: 'Evanston', district: 'Kuzey', price: '630.900 $', yoy: '−%2,73', photo: 'Evanston parkı', blurb: 'Parkları ve Stoney Trail\'e kolay erişimi olan, daha yeni ve daha uygun fiyatlı aile evleri.' },
+      { name: 'Cranston', district: 'Güneydoğu', price: '674.900 $', yoy: '−%1,92', photo: 'Cranston sırtı ve Bow Nehri vadisi', blurb: 'Fish Creek Park\'ın yanında, Bow Nehri vadisi yürüyüş yolları ve büyük bir sakinler kulübü olan bir aile mahallesi.' }
     ];
     const mustDefs = [
       { k: 'garage', label: 'Garaj', icon: 'M3 21V9l9-6 9 6v12M7 21v-8h10v8M7 17h10' },

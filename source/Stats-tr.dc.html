@@ -150,12 +150,17 @@ class Component extends DCLogic {
     const stackAll = [].concat(...base._mkeys.map((k) => base._tkeys.map((t) => lay(this._vals(k, t), k === base._cur && t === base._curT))));
     return Object.assign({}, base, { forms, stackM, stackAll });
   }
-  constructor(p) { super(p); this.state = { m: 'oct', t: 'det' }; }
+  constructor(p) { super(p); this.state = { m: 'nov', t: 'det' }; }
   _vals(mk, tk) {
     const D = ['Şehir Merkezi', 'Kuzeydoğu', 'Kuzey', 'Kuzeybatı', 'Batı', 'Güney', 'Güneydoğu', 'Doğu'];
     const L = { det: ['Müstakil ev', 'müstakil evler', 'müstakil ev'], semi: ['İkiz ev', 'ikiz evler', 'ikiz ev'], row: ['Sıra ev', 'sıra evler', 'sıra ev'], apt: ['Daire', 'daireler', 'daire'] };
     // Keep the latest month plus four past months. When a new month is added at the top, drop the last entry.
     const M = [
+      { k: 'nov', m: 'Kasım 2026', s: 'Kasım', src: 'https://www.creb.com/Housing_Statistics/documents/11_2026_Calgary_Monthly_Stats_Package.pdf', d: {
+        det: [728600, -0.04, 716, 2368, 3.31, 44, [[990700, 4.68], [543100, -7.11], [630900, -2.73], [762100, -0.43], [985600, 4.84], [699100, -0.04], [674900, -1.92], [466400, -7.81]]],
+        semi: [656800, 1.03, 137, 541, 3.95, 46, [[965300, 3.11], [436200, -6.17], [509200, -1.79], [666700, 1.46], [758100, -1.30], [505100, -1.92], [499900, -1.17], [366500, -7.00]]],
+        row: [408000, -4.90, 220, 958, 4.35, 52, [[550200, -4.43], [346700, -6.80], [384000, -5.44], [405000, -5.04], [431400, -6.01], [379900, -3.48], [410300, -5.13], [267600, -11.57]]],
+        apt: [283400, -8.05, 266, 1523, 5.73, 52, [[286900, -8.43], [246900, -10.67], [293600, -6.94], [279100, -6.75], [314200, -5.93], [260600, -10.01], [300000, -8.87], [203000, -11.93]]] } },
       { k: 'oct', m: 'Ekim 2026', s: 'Ekim', src: 'https://www.creb.com/Housing_Statistics/documents/10_2026_Calgary_Monthly_Stats_Package.pdf', d: {
         det: [735100, -0.72, 847, 2832, 3.34, 39, [[992500, 3.29], [548000, -6.58], [635700, -3.46], [765500, -2.53], [988400, 3.15], [705700, -0.63], [695700, -1.18], [463800, -6.81]]],
         semi: [685200, 0.78, 184, 581, 3.16, 40, [[961000, 1.59], [415100, -5.36], [480700, -2.02], [676200, 0.77], [812600, -0.20], [519100, -2.17], [503400, -0.87], [361000, -7.60]]],
@@ -175,12 +180,7 @@ class Component extends DCLogic {
         det: [743900, -1.87, 1012, 2939, 2.90, 33, [[992000, 0.91], [563900, -6.03], [647700, -4.93], [770600, -3.52], [1003800, 2.31], [719500, -1.42], [698900, -3.05], [490200, -3.47]]],
         semi: [691000, -0.30, 198, 573, 2.89, 36, [[968100, -0.04], [427600, -5.25], [492700, -2.72], [681700, -0.20], [839400, 1.75], [529800, -2.21], [505900, -2.88], [381900, -3.56]]],
         row: [418500, -6.10, 286, 1115, 3.90, 44, [[577100, -4.55], [334400, -13.21], [380700, -8.97], [436900, -2.56], [438000, -5.03], [383400, -3.67], [423300, -7.78], [261200, -14.16]]],
-        apt: [297600, -8.37, 408, 1999, 4.90, 54, [[304400, -7.95], [253400, -13.63], [301000, -9.53], [291700, -7.22], [326500, -7.72], [277000, -9.21], [315600, -7.83], [213100, -13.83]]] } },
-      { k: 'jun', m: 'Haziran 2026', s: 'Haziran', src: 'https://www.creb.com/Housing_Statistics/documents/06_2026_Calgary_Monthly_Stats_Package.pdf', d: {
-        det: [750500, -1.42, 1202, 2987, 2.49, 31, [[996800, 1.06], [560700, -6.80], [651600, -4.25], [791500, -0.64], [1025000, 3.72], [724100, -2.10], [700800, -3.11], [489400, -5.03]]],
-        semi: [694600, 0.17, 234, 584, 2.50, 36, [[971800, 0.19], [422900, -6.15], [496600, -1.41], [699400, 3.26], [846800, 2.52], [534900, -2.67], [504300, -4.03], [384100, -3.83]]],
-        row: [424100, -5.55, 338, 1152, 3.41, 41, [[585100, -4.33], [345500, -10.88], [383600, -9.16], [437100, -2.85], [442300, -4.88], [391000, -2.27], [427800, -7.58], [274900, -9.99]]],
-        apt: [299000, -8.95, 423, 2076, 4.91, 49, [[305700, -8.86], [254600, -14.59], [301000, -9.58], [295100, -7.55], [327300, -7.75], [277200, -9.59], [319800, -7.76], [214500, -15.42]]] } }
+        apt: [297600, -8.37, 408, 1999, 4.90, 54, [[304400, -7.95], [253400, -13.63], [301000, -9.53], [291700, -7.22], [326500, -7.72], [277000, -9.21], [315600, -7.83], [213100, -13.83]]] } }
     ].slice(0, 5);
     const money = (n) => Math.round(n).toLocaleString('tr-TR') + ' $';
     const num = (x, d) => x.toFixed(d).replace('.', ',');
@@ -234,7 +234,7 @@ class Component extends DCLogic {
       sell: [
         seller1,
         { n: String(det.dom), u: 'piyasada gün', h: tv('Müstakil evler hâlâ hızlı satılıyor', 'Müstakil evler hâlâ hızlı satılıyordu'), p: 'Doğru fiyatlanan müstakil evler ortalama yaklaşık ' + wk + tv(' haftada satılıyor.', ' haftada satılıyordu.') },
-        { n: det.inv.toLocaleString('tr-TR'), u: 'satıştaki müstakil ev', h: 'Daha fazla rekabet', p: tv('Piyasada daha fazla ilan varken, ilk günden doğru fiyat ve güçlü bir sunum daha da önemli.', 'Piyasada daha fazla ilan varken, ilk günden doğru fiyat ve güçlü bir sunum daha da önemliydi.') }
+        { n: det.inv.toLocaleString('tr-TR'), u: 'satıştaki müstakil ev', h: 'Karşılaştırılacak çok ev', p: tv('Alıcıların karşılaştırabileceği bu kadar çok ev varken, ilk günden doğru fiyat ve güçlü bir sunum daha da önemli.', 'Alıcıların karşılaştırabileceği bu kadar çok ev varken, ilk günden doğru fiyat ve güçlü bir sunum daha da önemliydi.') }
       ],
       months: M.map((x) => ({ l: x.m + (x.k === M[0].k ? ' · En güncel' : ''), on: x.k === mo.k ? 'true' : 'false', bg: x.k === mo.k ? '#F4EFE6' : 'transparent', color: x.k === mo.k ? '#0D0D0D' : '#F4EFE6', pick: () => this.setState({ m: x.k }) }))
     };

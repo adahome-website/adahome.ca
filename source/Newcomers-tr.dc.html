@@ -62,7 +62,7 @@
 <section id="can-i-buy" style="max-width: 1240px; margin: 0 auto; padding: 88px 24px; scroll-margin-top: 16px">
 <p style="margin: 0 0 8px; font-size: 12px; letter-spacing: 0.3em; text-transform: uppercase; color: #5A564E">Büyük soru</p>
 <h2 style="margin: 0 0 12px; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(36px, 4vw, 56px); line-height: 1.05">Daimi oturum ya da vatandaşlık olmadan ev alabilir miyim?</h2>
-<p style="margin: 0 0 28px; max-width: 760px; font-size: 18px">Daimi oturum sahipleri vatandaşlar gibi ev alabilir. Diğer Kanadalı olmayanların çoğu şu anda Calgary'de ev alamıyor; ancak önemli istisnalar var ve kuralın 1 Ocak 2027'de sona ermesi planlanıyor.</p>
+<p style="margin: 0 0 28px; max-width: 760px; font-size: 18px">Daimi oturum sahipleri vatandaşlar gibi ev alabilir. Diğer Kanadalı olmayanların çoğu şu anda Calgary'de ev alamıyor; ancak önemli istisnalar var. Kuralın 1 Ocak 2027'de sona ermesi planlanıyor; federal hükümet ise 2029'a kadar uzatılmasını önerdi.</p>
 
 <div style="background: #FBF8F2; border-radius: 28px; padding: 32px; margin-bottom: 24px">
 <p style="margin: 0 0 14px; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 600">Hızlı kontrol · Statünüz nedir?</p>
@@ -78,7 +78,7 @@
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px">
 <div style="background: #0D0D0D; color: #F4EFE6; border-radius: 24px; padding: 28px">
 <h3 style="margin: 0 0 10px; font-size: 18px; font-weight: 600">Kural, sade bir dille</h3>
-<p style="margin: 0 0 10px; color: #C9BFAE">Kanada'nın Kanadalı Olmayanların Konut Satın Almasını Yasaklayan Yasası (Prohibition on the Purchase of Residential Property by Non-Canadians Act) 1 Ocak 2023'ten beri yürürlükte. Şu anda 1 Ocak 2027'de sona ermesi planlanıyor. Ekim 2026 itibarıyla federal hükümet yasayı yeniden değerlendiriyor ve sona erip ermeyeceğini, uzatılıp uzatılmayacağını ya da değişip değişmeyeceğini henüz açıklamadı. Karar verilir verilmez bu sayfayı güncelleyeceğim.</p>
+<p style="margin: 0 0 10px; color: #C9BFAE">Kanada'nın Kanadalı Olmayanların Konut Satın Almasını Yasaklayan Yasası (Prohibition on the Purchase of Residential Property by Non-Canadians Act) 1 Ocak 2023'ten beri yürürlükte. Şu anda 1 Ocak 2027'de sona ermesi planlanıyor. Federal hükümet, 2026 bütçesinde (5 Kasım 2026) yasanın iki yıl uzatılarak 1 Ocak 2029'a kadar sürmesini ve yeni yapılan evlerin muaf tutulmasını önerdi. Bu henüz yasalaşmadı: yeni bir yasa ve yönetmelik gerekiyor, o zamana kadar mevcut kurallar geçerli. Karar verilir verilmez bu sayfayı güncelleyeceğim.</p>
 <p style="margin: 0; color: #C9BFAE">Kurala uymamak 10.000 $'a kadar para cezasına yol açabilir ve mahkeme evin satılmasına karar verebilir.</p>
 </div>
 <div style="background: #FBF8F2; border-radius: 24px; padding: 28px">
@@ -97,7 +97,7 @@
 <p style="margin: 0; color: #5A564E">Bu bölgelerin dışındaki evler ve 4 veya daha fazla üniteli binalar kapsam dışıdır. Kiralamak her zaman serbesttir.</p>
 </div>
 </div>
-<p style="margin: 20px 0 0; font-size: 13px; color: #5A564E">Genel bilgidir, hukuki tavsiye değildir. Kuralların ve istisnaların şartları vardır; teklif vermeden önce durumunuzu bir göçmenlik veya gayrimenkul avukatıyla teyit edin. İlk görüşmemizde statünüzü soracağım ki en baştan buna göre planlayalım. Kaynaklar: Kanada Hükümeti, CMHC, Alberta.ca. Ekim 2026'da güncellendi.</p>
+<p style="margin: 20px 0 0; font-size: 13px; color: #5A564E">Genel bilgidir, hukuki tavsiye değildir. Kuralların ve istisnaların şartları vardır; teklif vermeden önce durumunuzu bir göçmenlik veya gayrimenkul avukatıyla teyit edin. İlk görüşmemizde statünüzü soracağım ki en baştan buna göre planlayalım. Kaynaklar: Kanada Hükümeti, CMHC, Alberta.ca. Aralık 2026'da güncellendi.</p>
 </section>
 
 <section style="background: #0D0D0D; color: #F4EFE6">
@@ -144,7 +144,7 @@ class Component extends DCLogic {
       ['work', 'Çalışma izni', 'Büyük ihtimalle evet', 'maybe', 'Ev aldığınız gün çalışma izninizin en az 183 günü kalmışsa bir ev alabilirsiniz. Bankaların kuralları farklılık gösterir; erkenden bir mortgage danışmanıyla konuşun.'],
       ['study', 'Öğrenci izni', 'Belki', 'maybe', 'Son 5 yılın her birinde Kanada\'da vergi beyannamesi verdiyseniz ve en az 244 gün Kanada\'da bulunduysanız, 500.000 $ veya daha düşük bir ev alabilirsiniz.'],
       ['refugee', 'Korunan kişi veya mülteci başvurucusu', 'Evet', 'yes', 'Korunan kişiler ev alabilir. Mülteci başvurucuları, başvuruları Mülteci Koruma Bölümü\'ne sevk edildikten sonra ev alabilir.'],
-      ['abroad', 'Ziyaretçi veya yurt dışında yaşayan', 'Şu anda hayır', 'no', 'Yurt dışında yaşayan veya ziyaretçi olan Kanadalı olmayanlar, vatandaş ya da PR olan bir eşle birlikte almadıkları sürece şu anda Calgary\'de ev alamıyor. Yasağın 1 Ocak 2027\'de sona ermesi planlanıyor.']
+      ['abroad', 'Ziyaretçi veya yurt dışında yaşayan', 'Şu anda hayır', 'no', 'Yurt dışında yaşayan veya ziyaretçi olan Kanadalı olmayanlar, vatandaş ya da PR olan bir eşle birlikte almadıkları sürece şu anda Calgary\'de ev alamıyor. Yasağın 1 Ocak 2027\'de sona ermesi planlanıyor; ancak federal hükümet 1 Ocak 2029\'a kadar uzatılmasını önerdi.']
     ];
     const cur = this.state.status;
     const pick = S.find((x) => x[0] === cur) || S[1];

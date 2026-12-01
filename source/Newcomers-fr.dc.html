@@ -62,7 +62,7 @@
 <section id="can-i-buy" style="max-width: 1240px; margin: 0 auto; padding: 88px 24px; scroll-margin-top: 16px">
 <p style="margin: 0 0 8px; font-size: 12px; letter-spacing: 0.3em; text-transform: uppercase; color: #5A564E">La grande question</p>
 <h2 style="margin: 0 0 12px; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(36px, 4vw, 56px); line-height: 1.05">Puis-je acheter sans résidence permanente ni citoyenneté?</h2>
-<p style="margin: 0 0 28px; max-width: 760px; font-size: 18px">Les résidents permanents peuvent acheter comme les citoyens. La plupart des autres non-Canadiens ne peuvent pas acheter de maison à Calgary pour le moment, mais il existe des exceptions importantes, et la règle doit prendre fin le 1er janvier 2027.</p>
+<p style="margin: 0 0 28px; max-width: 760px; font-size: 18px">Les résidents permanents peuvent acheter comme les citoyens. La plupart des autres non-Canadiens ne peuvent pas acheter de maison à Calgary pour le moment, mais il existe des exceptions importantes. La règle doit prendre fin le 1er janvier 2027, et le gouvernement fédéral a proposé de la prolonger jusqu'en 2029.</p>
 
 <div style="background: #FBF8F2; border-radius: 28px; padding: 32px; margin-bottom: 24px">
 <p style="margin: 0 0 14px; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 600">Vérification rapide · Quel est votre statut?</p>
@@ -78,7 +78,7 @@
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px">
 <div style="background: #0D0D0D; color: #F4EFE6; border-radius: 24px; padding: 28px">
 <h3 style="margin: 0 0 10px; font-size: 18px; font-weight: 600">La règle, en termes simples</h3>
-<p style="margin: 0 0 10px; color: #C9BFAE">La Loi sur l'interdiction d'achat d'immeubles résidentiels par des non-Canadiens est en vigueur depuis le 1er janvier 2023. Elle doit actuellement prendre fin le 1er janvier 2027. En octobre 2026, le gouvernement fédéral la réexamine et n'a pas encore dit si elle prendra fin, sera prolongée ou modifiée. Je mettrai cette page à jour dès que ce sera décidé.</p>
+<p style="margin: 0 0 10px; color: #C9BFAE">La Loi sur l'interdiction d'achat d'immeubles résidentiels par des non-Canadiens est en vigueur depuis le 1er janvier 2023. Elle doit actuellement prendre fin le 1er janvier 2027. Dans le budget 2026 (5 novembre 2026), le gouvernement fédéral a proposé de la prolonger de deux ans, jusqu'au 1er janvier 2029, et d'en exempter les maisons neuves. Ce n'est pas encore la loi : il faut une nouvelle loi et de nouveaux règlements, et d'ici là les règles actuelles s'appliquent. Je mettrai cette page à jour dès que ce sera décidé.</p>
 <p style="margin: 0; color: #C9BFAE">Enfreindre la règle peut entraîner une amende allant jusqu'à 10 000 $, et un tribunal peut ordonner la vente de la maison.</p>
 </div>
 <div style="background: #FBF8F2; border-radius: 24px; padding: 28px">
@@ -97,7 +97,7 @@
 <p style="margin: 0; color: #5A564E">Les propriétés situées hors de ces secteurs et les immeubles de 4 logements ou plus ne sont pas visés. La location est toujours permise.</p>
 </div>
 </div>
-<p style="margin: 20px 0 0; font-size: 13px; color: #5A564E">Information générale, pas un avis juridique. Les règles et les exemptions comportent des conditions; confirmez votre situation avec un avocat en immigration ou en droit immobilier avant de faire une offre. Je vous poserai des questions sur votre statut dès notre première rencontre pour planifier en conséquence. Sources : gouvernement du Canada, SCHL, Alberta.ca. Mis à jour en octobre 2026.</p>
+<p style="margin: 20px 0 0; font-size: 13px; color: #5A564E">Information générale, pas un avis juridique. Les règles et les exemptions comportent des conditions; confirmez votre situation avec un avocat en immigration ou en droit immobilier avant de faire une offre. Je vous poserai des questions sur votre statut dès notre première rencontre pour planifier en conséquence. Sources : gouvernement du Canada, SCHL, Alberta.ca. Mis à jour en décembre 2026.</p>
 </section>
 
 <section style="background: #0D0D0D; color: #F4EFE6">
@@ -144,7 +144,7 @@ class Component extends DCLogic {
       ['work', 'Permis de travail', 'Probablement', 'maybe', 'Vous pouvez acheter une maison si votre permis de travail est valide encore au moins 183 jours le jour de l\'achat. Les règles des prêteurs varient; parlez tôt à un courtier hypothécaire.'],
       ['study', 'Permis d\'études', 'Peut-être', 'maybe', 'Vous pouvez acheter une maison de 500 000 $ ou moins si vous avez produit vos déclarations de revenus au Canada et passé au moins 244 jours au Canada au cours de chacune des 5 dernières années.'],
       ['refugee', 'Personne protégée ou demandeur d\'asile', 'Oui', 'yes', 'Les personnes protégées peuvent acheter. Les demandeurs d\'asile peuvent acheter une fois leur demande déférée à la Section de la protection des réfugiés.'],
-      ['abroad', 'Visiteur ou résident à l\'étranger', 'Pas pour le moment', 'no', 'Les non-Canadiens qui vivent à l\'étranger ou sont en visite ne peuvent pas acheter à Calgary pour le moment, sauf avec un époux ou conjoint citoyen ou résident permanent. L\'interdiction doit prendre fin le 1er janvier 2027.']
+      ['abroad', 'Visiteur ou résident à l\'étranger', 'Pas pour le moment', 'no', 'Les non-Canadiens qui vivent à l\'étranger ou sont en visite ne peuvent pas acheter à Calgary pour le moment, sauf avec un époux ou conjoint citoyen ou résident permanent. L\'interdiction doit prendre fin le 1er janvier 2027, mais le gouvernement fédéral a proposé de la prolonger jusqu\'au 1er janvier 2029.']
     ];
     const cur = this.state.status;
     const pick = S.find((x) => x[0] === cur) || S[1];

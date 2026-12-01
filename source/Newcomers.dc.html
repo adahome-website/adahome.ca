@@ -62,7 +62,7 @@
 <section id="can-i-buy" style="max-width: 1240px; margin: 0 auto; padding: 88px 24px; scroll-margin-top: 16px">
 <p style="margin: 0 0 8px; font-size: 12px; letter-spacing: 0.3em; text-transform: uppercase; color: #5A564E">The big question</p>
 <h2 style="margin: 0 0 12px; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(36px, 4vw, 56px); line-height: 1.05">Can I buy without PR or citizenship?</h2>
-<p style="margin: 0 0 28px; max-width: 760px; font-size: 18px">Permanent residents can buy just like citizens. Most other non-Canadians can't buy a home in Calgary right now, but there are important exceptions, and the rule is set to end on January 1, 2027.</p>
+<p style="margin: 0 0 28px; max-width: 760px; font-size: 18px">Permanent residents can buy just like citizens. Most other non-Canadians can't buy a home in Calgary right now, but there are important exceptions. The rule is set to end on January 1, 2027, and the federal government has proposed extending it to 2029.</p>
 
 <div style="background: #FBF8F2; border-radius: 28px; padding: 32px; margin-bottom: 24px">
 <p style="margin: 0 0 14px; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 600">Quick check · What's your status?</p>
@@ -78,7 +78,7 @@
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px">
 <div style="background: #0D0D0D; color: #F4EFE6; border-radius: 24px; padding: 28px">
 <h3 style="margin: 0 0 10px; font-size: 18px; font-weight: 600">The rule, in plain language</h3>
-<p style="margin: 0 0 10px; color: #C9BFAE">Canada's Prohibition on the Purchase of Residential Property by Non-Canadians Act has been in force since January 1, 2023. It's currently set to end on January 1, 2027. As of October 2026 the federal government is reviewing it and hasn't said whether it will end, be extended or change. I'll update this page as soon as it's decided.</p>
+<p style="margin: 0 0 10px; color: #C9BFAE">Canada's Prohibition on the Purchase of Residential Property by Non-Canadians Act has been in force since January 1, 2023. It's currently set to end on January 1, 2027. In Budget 2026 (November 5, 2026), the federal government proposed extending it by two years, to January 1, 2029, and exempting newly built homes. That isn't law yet: it needs new legislation and regulations, and until then the current rules apply. I'll update this page as soon as it's decided.</p>
 <p style="margin: 0; color: #C9BFAE">Breaking the rule can mean a fine of up to $10,000, and a court can order the home sold.</p>
 </div>
 <div style="background: #FBF8F2; border-radius: 24px; padding: 28px">
@@ -97,7 +97,7 @@
 <p style="margin: 0; color: #5A564E">Homes outside those areas, and buildings with 4 or more units, aren't covered. Renting is always allowed.</p>
 </div>
 </div>
-<p style="margin: 20px 0 0; font-size: 13px; color: #5A564E">General information, not legal advice. Rules and exemptions have conditions, so please confirm your situation with an immigration or real estate lawyer before you make an offer. I'll ask about your status at our first meeting so we plan around it from day one. Sources: Government of Canada, CMHC, Alberta.ca. Updated October 2026.</p>
+<p style="margin: 20px 0 0; font-size: 13px; color: #5A564E">General information, not legal advice. Rules and exemptions have conditions, so please confirm your situation with an immigration or real estate lawyer before you make an offer. I'll ask about your status at our first meeting so we plan around it from day one. Sources: Government of Canada, CMHC, Alberta.ca. Updated December 2026.</p>
 </section>
 
 <section style="background: #0D0D0D; color: #F4EFE6">
@@ -144,7 +144,7 @@ class Component extends DCLogic {
       ['work', 'Work permit', 'Likely yes', 'maybe', 'You can buy one home if your work permit has at least 183 days left on it on the day you buy. Lender rules vary, so talk to a mortgage broker early.'],
       ['study', 'Study permit', 'Maybe', 'maybe', 'You can buy one home of $500,000 or less if you have filed Canadian tax returns and spent at least 244 days in Canada in each of the past 5 years.'],
       ['refugee', 'Protected person or refugee claimant', 'Yes', 'yes', 'Protected persons can buy. Refugee claimants can buy once their claim has been referred to the Refugee Protection Division.'],
-      ['abroad', 'Visitor or living abroad', 'Not right now', 'no', 'Non-Canadians living abroad or visiting can\'t buy in Calgary right now, unless buying with a spouse or partner who is a citizen or PR. The ban is set to end on January 1, 2027.']
+      ['abroad', 'Visitor or living abroad', 'Not right now', 'no', 'Non-Canadians living abroad or visiting can\'t buy in Calgary right now, unless buying with a spouse or partner who is a citizen or PR. The ban is set to end on January 1, 2027, but the federal government has proposed extending it to January 1, 2029.']
     ];
     const cur = this.state.status;
     const pick = S.find((x) => x[0] === cur) || S[1];

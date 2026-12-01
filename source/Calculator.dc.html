@@ -61,7 +61,7 @@
 <div style="margin-top: 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px">
 <div style="background: #FBF8F2; border-radius: 20px; padding: 24px"><h3 style="margin: 0 0 6px; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 26px">No land transfer tax</h3><p style="margin: 0; color: #5A564E; font-size: 15px">Alberta charges Land Titles fees instead, which are much smaller.</p></div>
 <div style="background: #FBF8F2; border-radius: 20px; padding: 24px"><h3 style="margin: 0 0 6px; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 26px">First-time buyer?</h3><p style="margin: 0; color: #5A564E; font-size: 15px">The FHSA and RRSP Home Buyers' Plan can help with your down payment.</p></div>
-<div style="background: #FBF8F2; border-radius: 20px; padding: 24px"><h3 style="margin: 0 0 6px; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 26px">Calgary benchmarks</h3><p style="margin: 0; color: #5A564E; font-size: 15px">Detached $735,100 · Townhouse $407,500 · Condo $288,800 (CREB, Oct 2026).</p></div>
+<div style="background: #FBF8F2; border-radius: 20px; padding: 24px"><h3 style="margin: 0 0 6px; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 26px">Calgary benchmarks</h3><p style="margin: 0; color: #5A564E; font-size: 15px">Detached $728,600 · Townhouse $408,000 · Condo $283,400 (CREB, Nov 2026).</p></div>
 </div>
 </section>
 
@@ -148,7 +148,7 @@ class Component extends DCLogic {
     ["consultation"].forEach((k) => { forms[k] = { show: !sent[k], done: !!sent[k], formVis: sent[k] ? 'hidden' : 'visible', doneVis: sent[k] ? 'visible' : 'hidden', formHid: sent[k] ? 'true' : 'false', doneHid: sent[k] ? 'false' : 'true', submit: (e) => { if (e && e.preventDefault) e.preventDefault(); const fm = e && e.target && e.target.form; if (fm && fm.reportValidity && !fm.reportValidity()) return; this.setState({ sent: Object.assign({}, sent, { [k]: true }) }); }, reset: () => this.setState({ sent: Object.assign({}, sent, { [k]: false }) }) }; });
     return Object.assign({}, this._vals(), { forms });
   }
-  constructor(p) { super(p); this.state = { price: 550000, rate: 4.5, dp: 'min', iPrice: 407500, iRent: 2300, iRate: 4.5, cTax: 250, cIns: 75, cFees: 250, cMaint: 75, cVac: 5 }; }
+  constructor(p) { super(p); this.state = { price: 550000, rate: 4.75, dp: 'min', iPrice: 408000, iRent: 2300, iRate: 4.75, cTax: 250, cIns: 75, cFees: 250, cMaint: 75, cVac: 5 }; }
   _vals() {
     const s = this.state;
     const dr = s.drafts || {};
@@ -187,7 +187,7 @@ class Component extends DCLogic {
     const noi = (s.iRent - iCost) * 12;
     const fPrice = field('price', Math.round(price).toLocaleString('en-CA'), (v) => ({ price: Math.min(10000000, v) }));
     const fDown = field('dpAmt', s.dp === 'custom' ? String(s.dpAmt || 0) : '', (v) => ({ dp: 'custom', dpAmt: v }));
-    const fRate = field('rate', [4, 4.5, 5].includes(s.rate) ? '' : String(s.rate), (v) => ({ rate: Math.min(30, v) }));
+    const fRate = field('rate', [4.25, 4.75, 5.25].includes(s.rate) ? '' : String(s.rate), (v) => ({ rate: Math.min(30, v) }));
     const fIPrice = field('iPrice', Math.round(s.iPrice).toLocaleString('en-CA'), (v) => ({ iPrice: v }));
     const fIRent = field('iRent', Math.round(s.iRent).toLocaleString('en-CA'), (v) => ({ iRent: v }));
     const costs = COSTS.map(([k, label, hint]) => {
@@ -212,16 +212,16 @@ class Component extends DCLogic {
       priceVal: fPrice.val, setPrice: fPrice.set, priceBlur: fPrice.blur,
       iPriceVal: fIPrice.val, setIPrice: fIPrice.set, iPriceBlur: fIPrice.blur,
       iPriceUp: () => this.setState({ iPrice: s.iPrice + 10000 }), iPriceDown: () => this.setState({ iPrice: Math.max(10000, s.iPrice - 10000) }),
-      iPricePresets: [[288800, 'Condo $289K'], [407500, 'Townhouse $408K'], [685200, 'Semi $685K'], [735100, 'Detached $735K']].map(([v, l]) => ({ label: l, pick: () => this.setState({ iPrice: v }) })),
+      iPricePresets: [[283400, 'Condo $283K'], [408000, 'Townhouse $408K'], [656800, 'Semi $657K'], [728600, 'Detached $729K']].map(([v, l]) => ({ label: l, pick: () => this.setState({ iPrice: v }) })),
       iRentVal: fIRent.val, setIRent: fIRent.set, iRentBlur: fIRent.blur,
       iRentUp: () => this.setState({ iRent: s.iRent + 100 }), iRentDown: () => this.setState({ iRent: Math.max(0, s.iRent - 100) }),
       iRentPresets: [1800, 2300, 2900, 3500].map((v) => ({ label: money(v), pick: () => this.setState({ iRent: v }) })),
-      presets: [[288800, 'Condo $289K'], [407500, 'Townhouse $408K'], [735100, 'Detached $735K']].map(([v, l]) => ({ label: l, pick: () => setP(v) })),
+      presets: [[283400, 'Condo $283K'], [408000, 'Townhouse $408K'], [728600, 'Detached $729K']].map(([v, l]) => ({ label: l, pick: () => setP(v) })),
       downs: [['min', 'Minimum'], ['10', '10%'], ['15', '15%'], ['20', '20%']].map(([k, l]) => Object.assign({ label: l, pick: () => this.setState({ dp: k }) }, pill(s.dp === k))),
-      rates: [[4, '4.0%'], [4.5, '4.5%'], [5, '5.0%']].map(([k, l]) => Object.assign({ label: l, pick: () => this.setState({ rate: k }) }, pill(s.rate === k))),
+      rates: [[4.25, '4.25%'], [4.75, '4.75%'], [5.25, '5.25%']].map(([k, l]) => Object.assign({ label: l, pick: () => this.setState({ rate: k }) }, pill(s.rate === k))),
       dpVal: fDown.val, rateVal: fRate.val, downBlur: fDown.blur, rateBlur: fRate.blur,
       dcBg: s.dp === 'custom' ? '#0D0D0D' : 'transparent', dcCol: s.dp === 'custom' ? '#F4EFE6' : '#0D0D0D',
-      rcBg: [4, 4.5, 5].includes(s.rate) ? 'transparent' : '#0D0D0D', rcCol: [4, 4.5, 5].includes(s.rate) ? '#0D0D0D' : '#F4EFE6',
+      rcBg: [4.25, 4.75, 5.25].includes(s.rate) ? 'transparent' : '#0D0D0D', rcCol: [4.25, 4.75, 5.25].includes(s.rate) ? '#0D0D0D' : '#F4EFE6',
       setDown: fDown.set,
       setRate: fRate.set,
       downNote: 'Minimum for this price: ' + money(minDown) + '. Under 20% down needs mortgage default insurance.' + (s.dp === 'custom' && (s.dpAmt || 0) < minDown ? ' Your amount is below the minimum, so the minimum is used.' : ''),
